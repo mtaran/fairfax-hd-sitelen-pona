@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairfax HD — sitelen pona font</title>
+<meta name="description" content="Fairfax HD, Fairfax Pona HD, and Fairfax Pula HD sitelen pona fonts, hosted for direct browser use.">
+<style>
+  /* ---- Web fonts ---------------------------------------------------- */
+  @font-face {
+    font-family: "Fairfax HD";
+    src: url("fonts/FairfaxHD.woff2") format("woff2"),
+         url("fonts/FairfaxHD.woff")  format("woff"),
+         url("fonts/FairfaxHD.ttf")   format("truetype");
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Fairfax Pona HD";
+    src: url("fonts/FairfaxPonaHD.woff2") format("woff2"),
+         url("fonts/FairfaxPonaHD.woff")  format("woff"),
+         url("fonts/FairfaxPonaHD.ttf")   format("truetype");
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Fairfax Pula HD";
+    src: url("fonts/FairfaxPulaHD.woff2") format("woff2"),
+         url("fonts/FairfaxPulaHD.woff")  format("woff"),
+         url("fonts/FairfaxPulaHD.ttf")   format("truetype");
+    font-display: swap;
+  }
+
+  /* ---- Theme -------------------------------------------------------- */
+  :root {
+    --bg: #faf8f3;
+    --panel: #ffffff;
+    --ink: #1c1a17;
+    --muted: #6b6459;
+    --line: #e6e0d5;
+    --accent: #b5482a;
+    --code-bg: #f2efe8;
+    --shadow: 0 1px 2px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16140f;
+      --panel: #201d17;
+      --ink: #f0ece3;
+      --muted: #a49c8c;
+      --line: #332f26;
+      --accent: #e8825f;
+      --code-bg: #2a261e;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+  /* sitelen pona rendering helpers */
+  .sp   { font-family: "Fairfax Pona HD", "Fairfax HD", monospace;
+          font-feature-settings: "calt" 1, "liga" 1; }
+  .pula { font-family: "Fairfax Pula HD", "Fairfax HD", monospace;
+          font-feature-settings: "calt" 1, "liga" 1; }
+
+  /* ---- Header ------------------------------------------------------- */
+  header { padding: 64px 0 40px; border-bottom: 1px solid var(--line); text-align: center; }
+  .glyph-hero {
+    font-family: "Fairfax Pona HD", monospace;
+    font-feature-settings: "calt" 1, "liga" 1;
+    font-size: clamp(64px, 16vw, 132px);
+    line-height: 1;
+    color: var(--accent);
+    margin: 0 0 12px;
+    word-break: break-word;
+  }
+  h1 { font-size: clamp(28px, 5vw, 40px); margin: 0 0 8px; letter-spacing: -.02em; }
+  .tagline { color: var(--muted); font-size: 18px; margin: 0 auto; max-width: 46ch; }
+  .toki { font-style: italic; }
+
+  /* ---- Sections ----------------------------------------------------- */
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 22px; margin: 0 0 6px; letter-spacing: -.01em; }
+  .lead { color: var(--muted); margin: 0 0 22px; }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 24px;
+    box-shadow: var(--shadow);
+  }
+  .card + .card { margin-top: 16px; }
+  .card h3 { margin: 0 0 4px; font-size: 17px; }
+  .card .meta { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .sample { font-size: 40px; line-height: 1.5; word-break: break-word; }
+  .sample.latin { font-size: 30px; }
+
+  /* ---- Playground --------------------------------------------------- */
+  .play-out {
+    min-height: 120px;
+    font-size: clamp(40px, 9vw, 72px);
+    line-height: 1.4;
+    color: var(--accent);
+    word-break: break-word;
+    padding: 8px 2px 18px;
+  }
+  textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 84px;
+    font: 16px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color: var(--ink);
+    background: var(--code-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+  .toggle { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14px; cursor: pointer; }
+
+  /* ---- Usage / code ------------------------------------------------- */
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+    overflow-x: auto;
+    font: 13.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  a { color: var(--accent); }
+
+  .dl { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .dl a {
+    display: inline-flex; gap: 6px; align-items: baseline;
+    padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--panel); text-decoration: none; font-size: 14px; box-shadow: var(--shadow);
+  }
+  .dl a b { font-weight: 600; }
+  .dl a span { color: var(--muted); font-size: 12px; }
+
+  footer { padding: 40px 0 64px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="glyph-hero">toki pona</p>
+    <h1>Fairfax HD</h1>
+    <p class="tagline">Kreative Software's pixel-perfect <span class="toki">sitelen pona</span> fonts, hosted for direct use in the browser.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>Try it live</h2>
+    <p class="lead">Type toki pona in the Latin alphabet (<span class="toki">sitelen Lasina</span>). Fairfax Pona HD transcribes it to <span class="toki">sitelen pona</span> automatically through OpenType contextual features.</p>
+    <div class="play-out sp" id="out">toki pona li pona tawa mi</div>
+    <textarea id="in" spellcheck="false" aria-label="Type toki pona text">toki pona li pona tawa mi</textarea>
+    <div class="row">
+      <label class="toggle"><input type="checkbox" id="pulaToggle"> render with Fairfax Pula HD (rounded)</label>
+    </div>
+  </section>
+
+  <section>
+    <h2>The family</h2>
+    <p class="lead">Three builds are hosted here. All are a single 4096&times;4096 EM master, so glyphs stay crisp at any size.</p>
+
+    <div class="card">
+      <h3>Fairfax Pona HD</h3>
+      <p class="meta">Auto-transcribes <span class="toki">sitelen Lasina</span> &rarr; <span class="toki">sitelen pona</span>. Best for writing toki pona.</p>
+      <div class="sample sp">toki pona li pona &middot; mi olin e sina &middot; suno li suli</div>
+    </div>
+
+    <div class="card">
+      <h3>Fairfax Pula HD</h3>
+      <p class="meta">Same transcription, with rounded (<span class="toki">pula</span>) glyph forms.</p>
+      <div class="sample pula">toki pona li pona &middot; mi olin e sina &middot; suno li suli</div>
+    </div>
+
+    <div class="card">
+      <h3>Fairfax HD</h3>
+      <p class="meta">The base font. <span class="toki">sitelen pona</span> glyphs live in the Private Use Area; Latin text stays Latin.</p>
+      <div class="sample latin" style="font-family:'Fairfax HD',monospace">The quick brown fox &middot; toki pona 0123456789</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Use it on your site</h2>
+    <p class="lead">Link the hosted font directly — no download or build step needed.</p>
+    <pre><code>&lt;style&gt;
+@font-face {
+  font-family: "Fairfax Pona HD";
+  src: url("https://mtaran.github.io/fairfax-hd-sitelen-pona/fonts/FairfaxPonaHD.woff2") format("woff2");
+  font-display: swap;
+}
+.sitelen-pona {
+  font-family: "Fairfax Pona HD", monospace;
+  font-feature-settings: "calt" 1, "liga" 1;
+}
+&lt;/style&gt;
+
+&lt;p class="sitelen-pona"&gt;toki pona li pona tawa mi&lt;/p&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>Download</h2>
+    <p class="lead">Each build ships as WOFF2, WOFF, and TTF.</p>
+    <div class="dl">
+      <a href="fonts/FairfaxPonaHD.woff2"><b>Fairfax&nbsp;Pona&nbsp;HD</b> <span>woff2</span></a>
+      <a href="fonts/FairfaxPonaHD.woff"><b>Fairfax&nbsp;Pona&nbsp;HD</b> <span>woff</span></a>
+      <a href="fonts/FairfaxPonaHD.ttf"><b>Fairfax&nbsp;Pona&nbsp;HD</b> <span>ttf</span></a>
+      <a href="fonts/FairfaxPulaHD.woff2"><b>Fairfax&nbsp;Pula&nbsp;HD</b> <span>woff2</span></a>
+      <a href="fonts/FairfaxPulaHD.ttf"><b>Fairfax&nbsp;Pula&nbsp;HD</b> <span>ttf</span></a>
+      <a href="fonts/FairfaxHD.woff2"><b>Fairfax&nbsp;HD</b> <span>woff2</span></a>
+      <a href="fonts/FairfaxHD.ttf"><b>Fairfax&nbsp;HD</b> <span>ttf</span></a>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Fairfax HD &copy; 2017–2020 Kreative Software, released under the
+      <a href="OFL.txt">SIL Open Font License 1.1</a>.
+      Original source: <a href="https://www.kreativekorp.com/software/fonts/fairfaxponahd/">kreativekorp.com</a>.</p>
+    <p>This repository re-hosts the fonts unmodified for browser access. It is not affiliated with Kreative Software.</p>
+  </div>
+</footer>
+
+<script>
+  var input = document.getElementById('in');
+  var out = document.getElementById('out');
+  var pula = document.getElementById('pulaToggle');
+  function render() {
+    out.textContent = input.value || ' ';
+    out.className = 'play-out ' + (pula.checked ? 'pula' : 'sp');
+  }
+  input.addEventListener('input', render);
+  pula.addEventListener('change', render);
+  render();
+</script>
+
+</body>
+</html>

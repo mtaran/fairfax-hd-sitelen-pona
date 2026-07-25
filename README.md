@@ -15,6 +15,7 @@ Each build is provided as WOFF2, WOFF, and TTF under [`fonts/`](fonts/):
 | **Fairfax Pona HD** | Auto-transcribes *sitelen Lasina* (Latin) → *sitelen pona* via OpenType contextual features. Best for writing toki pona. |
 | **Fairfax Pula HD** | Same transcription with rounded (*pula*) glyph forms. |
 | **Fairfax HD** | Base font; sitelen pona glyphs live in the Private Use Area, Latin stays Latin. |
+| **Fairfax Micro** | Minimal subset of Fairfax HD: only the UCSUR sitelen pona block (U+F1900–U+F19FF) plus the whitespace its layout needs (space, ZWJ, U+3000). No Latin glyphs, so it can sit first in any font stack and everything else falls through. ~58 KB as WOFF2. |
 
 ## Use it
 
@@ -40,5 +41,6 @@ the contextual alternates (`calt`) and ligatures (`liga`) do the transcription.
 ## License
 
 The fonts are © 2017–2020 Kreative Software and released under the
-[SIL Open Font License 1.1](OFL.txt). They are re-hosted here **unmodified**.
-This repository is not affiliated with Kreative Software.
+[SIL Open Font License 1.1](OFL.txt). The three HD builds are re-hosted here
+**unmodified**; Fairfax Micro is a subset build derived from Fairfax HD under
+the same license. This repository is not affiliated with Kreative Software.

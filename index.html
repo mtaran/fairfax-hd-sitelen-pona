@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fairfax HD — sitelen pona font</title>
-<meta name="description" content="Fairfax HD, Fairfax Pona HD, and Fairfax Pula HD sitelen pona fonts, hosted for direct browser use.">
+<meta name="description" content="Fairfax HD, Fairfax Pona HD, Fairfax Pula HD, and Fairfax Micro sitelen pona fonts, hosted for direct browser use.">
 <style>
   /* ---- Web fonts ---------------------------------------------------- */
   @font-face {
@@ -26,6 +26,13 @@
     src: url("fonts/FairfaxPulaHD.woff2") format("woff2"),
          url("fonts/FairfaxPulaHD.woff")  format("woff"),
          url("fonts/FairfaxPulaHD.ttf")   format("truetype");
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Fairfax Micro";
+    src: url("fonts/FairfaxMicro.woff2") format("woff2"),
+         url("fonts/FairfaxMicro.woff")  format("woff"),
+         url("fonts/FairfaxMicro.ttf")   format("truetype");
     font-display: swap;
   }
 
@@ -175,7 +182,7 @@
 
   <section>
     <h2>The family</h2>
-    <p class="lead">Three builds are hosted here. All are a single 4096&times;4096 EM master, so glyphs stay crisp at any size.</p>
+    <p class="lead">Four builds are hosted here. The three HD builds share a single 4096&times;4096 EM master, so glyphs stay crisp at any size.</p>
 
     <div class="card">
       <h3>Fairfax Pona HD</h3>
@@ -193,6 +200,12 @@
       <h3>Fairfax HD</h3>
       <p class="meta">The base font. <span class="toki">sitelen pona</span> glyphs live in the Private Use Area; Latin text stays Latin.</p>
       <div class="sample latin" style="font-family:'Fairfax HD',monospace">The quick brown fox &middot; toki pona 0123456789</div>
+    </div>
+
+    <div class="card">
+      <h3>Fairfax Micro</h3>
+      <p class="meta">A minimal subset of Fairfax HD: only the UCSUR <span class="toki">sitelen pona</span> block (U+F1900&ndash;U+F19FF) plus the whitespace its layout needs. No Latin glyphs, so it layers cleanly over any font stack. Text below is UCSUR codepoints, not transcribed Latin.</p>
+      <div class="sample" style="font-family:'Fairfax Micro',monospace">&#xF196C;&#xF1954;&#xF1927;&#xF1954;&#xF1969;&#xF1934;</div>
     </div>
   </section>
 
@@ -225,6 +238,8 @@
       <a href="fonts/FairfaxPulaHD.ttf"><b>Fairfax&nbsp;Pula&nbsp;HD</b> <span>ttf</span></a>
       <a href="fonts/FairfaxHD.woff2"><b>Fairfax&nbsp;HD</b> <span>woff2</span></a>
       <a href="fonts/FairfaxHD.ttf"><b>Fairfax&nbsp;HD</b> <span>ttf</span></a>
+      <a href="fonts/FairfaxMicro.woff2"><b>Fairfax&nbsp;Micro</b> <span>woff2</span></a>
+      <a href="fonts/FairfaxMicro.ttf"><b>Fairfax&nbsp;Micro</b> <span>ttf</span></a>
     </div>
   </section>
 
@@ -235,7 +250,7 @@
     <p>Fairfax HD &copy; 2017–2020 Kreative Software, released under the
       <a href="OFL.txt">SIL Open Font License 1.1</a>.
       Original source: <a href="https://www.kreativekorp.com/software/fonts/fairfaxponahd/">kreativekorp.com</a>.</p>
-    <p>This repository re-hosts the fonts unmodified for browser access. It is not affiliated with Kreative Software.</p>
+    <p>The HD builds are re-hosted unmodified for browser access; Fairfax Micro is a subset build derived from Fairfax HD under the same license. This repository is not affiliated with Kreative Software.</p>
   </div>
 </footer>
 
